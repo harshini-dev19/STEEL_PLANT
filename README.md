@@ -40,4 +40,12 @@ A Flask-based web application for managing steel plant workforce attendance, rol
 3. Start the Flask server:
    python app.py
 
-Open [http://127.0.0.1:5000](http://127.0.0.1:5000) in your browser. Local SQLite databases (*.db, instance/) and environment files (.env) are excluded via .gitignore.
+Open [http://127.0.0.1:5000](http://127.0.0.1:5000) in your browser. Local SQLite databases (*.db, instance/) and environment files (.env) are excluded via .gitignore.  
+
+
+#Test Login With the Seeded Accounts in app.pysetup_database() in app.py creates four users in database.db on startup:  
+
+ Admin: admin@gmail.com / 123 / admin
+ Employee: emp@gmail.com / 123 / employe
+ Worker: worker@gmail.com / 123 / worker
+ Trainer: trainer@gmail.com / 123 / trainer
