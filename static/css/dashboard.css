@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: url('/static/images/dashboard-bg.jpg') no-repeat center/cover;
+    color: #fff;
+}
+
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background: rgba(0,0,0,0.85);
+    position: fixed;
+    padding-top: 20px;
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.sidebar button {
+    width: 90%;
+    margin: 10px;
+    padding: 12px;
+    background: #1e90ff;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sidebar button:hover {
+    background: #00bcd4;
+}
+
+.content {
+    margin-left: 240px;
+    padding: 20px;
+}
+
+.card {
+    background: rgba(0,0,0,0.7);
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    display: inline-block;
+    width: 200px;
+}
+
+.icon {
+    width: 20px;
+}

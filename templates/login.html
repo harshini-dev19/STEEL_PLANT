@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Steel Plant Login</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+
+    <!-- FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- 🌙 DARK MODE BUTTON -->
+<button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+
+<!-- 🎞️ BACKGROUND SLIDER -->
+<div class="bg-slider"></div>
+
+<!-- 📦 MAIN CONTAINER -->
+<div class="login-container">
+
+    <div class="login-box">
+
+        <!-- 🏭 LOGO -->
+        <img src="{{ url_for('static', filename='icons/icons.png') }}" class="main-icon">
+
+        <h2>Steel Plant System</h2>
+
+        <form method="POST" action="/login">
+
+            <!-- 📧 EMAIL -->
+            <div class="input-group">
+                <img src="{{ url_for('static', filename='icons/user.png') }}" class="input-icon">
+                <input type="text" name="email" placeholder="Enter Email" required>
+            </div>
+
+            <!-- 🔒 PASSWORD -->
+            <div class="input-group">
+                <img src="{{ url_for('static', filename='icons/password.png') }}" class="input-icon">
+                <input type="password" id="password" name="password" placeholder="Enter Password" required>
+                <span class="toggle-password" onclick="togglePassword()">👁</span>
+            </div>
+
+            <!-- 👥 ROLE -->
+            <select name="role" required style="width:100%; padding:10px; border-radius:8px; margin-top:10px;">
+                <option value="">Select Role</option>
+                <option value="admin">Admin</option>
+                <option value="employee">Employee</option>
+                <option value="worker">Worker</option>
+                <option value="trainer">Trainer</option>
+            </select>
+
+            <!-- 🔘 BUTTON -->
+            <button type="submit">Login</button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- JS -->
+<script src="{{ url_for('static', filename='js/login.js') }}"></script>
+
+</body>
+</html>

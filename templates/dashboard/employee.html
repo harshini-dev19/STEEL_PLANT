@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Dashboard</title>
+    <link rel="stylesheet" href="/static/css/dashboard.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>Employee</h2>
+
+    <button onclick="approveAttendance()">
+        <img src="/static/icons/clock.png" class="icon"> Approve Attendance
+    </button>
+
+    <button onclick="assignTask()">
+        <img src="/static/icons/user.png" class="icon"> Assign Task
+    </button>
+
+    <button onclick="getWorkers()">
+        <img src="/static/icons/user.png" class="icon"> View Workers
+    </button>
+
+    <button onclick="updateInventory()">
+        <img src="/static/icons/inventory.png" class="icon"> Inventory
+    </button>
+</div>
+
+<div class="content">
+    <h1>Employee Dashboard</h1>
+</div>
+
+<script src="/static/js/employee.js"></script>
+
+</body>
+</html>
